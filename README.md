@@ -369,7 +369,7 @@ Potential future improvements include:
 
 ## 13. Author
 
-**Swastik Saha**
+**Swastik Saha, Priyanka Sett, Sania Ghosh, Sajal Pakira**
 
 B.Tech – Computer Science and Information Technology
 
